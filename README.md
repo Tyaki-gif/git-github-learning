@@ -1,2 +1,11 @@
-# git-github-learning
-My first repository to learn Git and GitHub
+# Git & GitHub Learning
+
+This repository is created to learn the basics of Git and GitHub.
+
+## Purpose
+- Understand version control
+- Learn how GitHub works
+- Practice repositories and README files
+
+## Author
+Satyaki
