@@ -9,3 +9,4 @@ This repository is created to learn the basics of Git and GitHub.
 
 ## Author
 Satyaki
+This repository will be updated as I progress.
